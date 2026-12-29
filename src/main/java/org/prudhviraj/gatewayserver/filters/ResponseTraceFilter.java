@@ -35,7 +35,7 @@ public class ResponseTraceFilter {
 
                         // Get the correlation ID from the request headers
                         String correlationId = filterUtility.getCorrelationId(requestHeaders);
-                        if(!(exchange.getResponse().getHeaders().containsKey(filterUtility.CORRELATION_ID))){
+                        if(!(exchange.getResponse().getHeaders().containsHeader(filterUtility.CORRELATION_ID))){
                             // Log that we're adding the correlation ID to the response
                             logger.debug("Updated the correlation id to the outbound headers: {}", correlationId);
 

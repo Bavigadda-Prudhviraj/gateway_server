@@ -59,7 +59,7 @@ public class GatewayserverApplication {
                                         .retry(retryConfig -> retryConfig
                                                 .setRetries(2) // Retry a maximum of 2 times before failing
                                                 .setMethods(HttpMethod.GET) // Apply retry only for GET requests
-                                                .setBackoff(Duration.ofMillis(100), Duration.ofMillis(1000), 2, true) // Exponential backoff starting at 100ms, up to 1000ms, with multiplier 2
+                                                .setBackoff(Duration.ofMillis(100), Duration.ofMillis(1000), 2) // Exponential backoff starting at 100ms, up to 1000ms, with multiplier 2
                                         )
 
                         )
